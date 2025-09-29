@@ -1,0 +1,26 @@
+{
+  "name": "capstone-project",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon index.js",
+    "watch": "browser-sync start --proxy localhost:3000 --files 'views/*.ejs, public/css/*.css'"
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "axios": "^1.12.2",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.21",
+    "browser-sync": "^3.0.4",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.13"
+  }
+}
